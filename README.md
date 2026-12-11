@@ -1,0 +1,9 @@
+# Ground Support Coffeeshop
+
+A coffee shop page written in [Volt](https://github.com/Ethan2100/volt-studio): drinks menu, cart and checkout.
+
+- `coffeeshop.volt` is the main program. Open it in Volt Studio and press Preview.
+- `Cuppa-Joy-coffeeshop.html` is a standalone page version.
+- `Assets/` holds the pictures and videos the program loads. They are compressed (images max 1600 px, videos max 1280 px) and keep their original file names, so the paths in the code still match.
+
+Keep `Assets/` next to `coffeeshop.volt` when you open it.
